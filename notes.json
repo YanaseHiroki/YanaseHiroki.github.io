@@ -2,6 +2,19 @@
   "profile": "https://note.com/yanasehiroki",
   "notes": [
     {
+      "title": "Claude Code で回している開発体制の全体像 ―― 計画から並列で流せるタスクをピックアップしてまとめて統合し、画面の確認はブラウザに、守りは定期実行に任せる",
+      "url": "https://note.com/yanasehiroki/n/nbff0996255bd",
+      "date": "2026-12-02T04:38:34.000Z",
+      "image": null,
+      "excerpt": "Shopify アプリ「MYDO」を1人で提供しています。コードは Claude Code が書いています。私が手を動かしているのは、方針の選択、計画のレビュー、成果物のチェック、本番へ出す指示、外部への発信だけです。 この体制は、次の3…",
+      "tags": [
+        "Claude",
+        "AIエージェント",
+        "ClaudeCode"
+      ],
+      "paid": false
+    },
+    {
       "title": "警告のまま4日放っておいたら、77件のうち61件が「項目なし」で溜まった——Claude Code が作った機能の動作確認項目を、同じコミットで台帳に足すまで push を止める関門",
       "url": "https://note.com/yanasehiroki/n/nf350dec48a1f",
       "date": "2026-11-15T10:12:31.000Z",

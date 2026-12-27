@@ -86,8 +86,8 @@
       "image": null,
       "excerpt": "Claude Code を複数のセッションで同時に動かすとき、「git worktree を切ればいい」までは公式ドキュメントにも書いてあります。私もそこから始めましたが、壊れたのはその後です。 worktree を切った翌日から、依存・…",
       "tags": [
-        "プログラミング",
         "ClaudeCode",
+        "プログラミング",
         "AI駆動開発"
       ],
       "paid": true
